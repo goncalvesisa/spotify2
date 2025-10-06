@@ -1,0 +1,134 @@
+/* ===== GLOBAL ===== */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #121212;
+  color: #fff;
+  height: 100%;
+}
+
+.container {
+  display: flex;
+  height: calc(100vh - 70px); /* espaço para o player */
+}
+
+/* ===== MENU LATERAL ===== */
+.menu {
+  width: 300px;
+  background-color: #181818;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border-right: 1px solid #333;
+}
+
+.menu h2 {
+  color: #1db954;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.menu form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.menu input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background-color: #282828;
+  color: #fff;
+}
+
+.menu input:focus {
+  outline: 2px solid #1db954;
+}
+
+.menu button {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background-color: #1db954;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.menu button:hover {
+  background-color: #1ed760;
+}
+
+/* ===== LISTA DE MÚSICAS ===== */
+.musicas {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.musicas h2 {
+  color: #1db954;
+  margin-bottom: 15px;
+}
+
+.musica {
+  background-color: #282828;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.musica:hover {
+  background-color: #1db954;
+  color: #000;
+  transform: scale(1.02);
+}
+
+.musica img.capa {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-right: 10px;
+}
+
+.musica .info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.musica button {
+  margin-left: 5px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background-color: #1db954;
+  font-weight: bold;
+  color: #fff;
+}
+
+.musica button:hover {
+  background-color: #1ed760;
+}
+
+/* ===== PLAYER ===== */
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: #181818;
+  padding: 15px;
+  border-top: 1px solid #333;
+  text-align: center;
+}
+
+audio {
+  width: 95%;
+}

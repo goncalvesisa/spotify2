@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Spotify</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- ===== MENU LATERAL ===== -->
+    <aside class="menu">
+      <h2>Adicionar Música</h2>
+      <form id="form-musica">
+        <input type="text" id="titulo" placeholder="Título da música" required>
+        <input type="text" id="artista" placeholder="Artista" required>
+        <input type="url" id="url" placeholder="URL da música (mp3)" required>
+        <input type="url" id="capa" placeholder="URL da capa (opcional)">
+        <button type="submit">Adicionar</button>
+      </form>
+    </aside>
+
+    <!-- ===== LISTA DE MÚSICAS ===== -->
+    <main class="musicas">
+      <h2>Minhas Músicas</h2>
